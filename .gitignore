@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+kaggle/_code/
+*.zip
+# дані змагання не публікуємо; генеровані датасети відтворюються gen.py
+data/*.csv
+data/sft*.jsonl
+# сирі прогнози великі; лишаємо лише таблиці
+results/*.jsonl
+results/smoke/
+submission_*.csv
+data/msft5.jsonl
